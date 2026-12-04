@@ -10,12 +10,15 @@ a `.gitignore` that keeps build artifacts out of the repository.
 |--------|-------|--------|
 | [`lab01_Hutsul`](lab01_Hutsul/) | Clock tree configuration and interrupt service routines (ISR) in PSoC 4 | [README](lab01_Hutsul/README.md) |
 | [`lab02_Hutsul`](lab02_Hutsul/) | Asynchronous serial communication over UART (SCB): command-line console, Saleae Logic measurements | [README](lab02_Hutsul/README.md) |
+| [`lab03_Hutsul`](lab03_Hutsul/) | I2C master (SCB): bus scanner, register access to digital sensors (LSM6DS3TR-C, LIS3MDL, BMP280), transaction timing | [README](lab03_Hutsul/README.md) |
 
 ## Hardware
 
 * **CY8CKIT-042 PSoC 4 Pioneer Kit** with the **CY8C4245AXI-483** microcontroller (ARM Cortex-M0, 48 MHz).
   The kit has an on-board KitProg programmer/debugger, an RGB LED (P0[2] green, P0[3] blue, P1[6] red)
   and a user push button SW2 on P0[7].
+* **Smart_safe** board (lab 3): PSoC 4 with LSM6DS3TR-C, LIS3MDL and BMP280 sensors and an LCD1602
+  display behind a PCF8574 expander on a shared I2C bus.
 * **Saleae Logic** logic analyzer (optional) for measuring the generated signals.
 
 ## Software
