@@ -10,7 +10,7 @@ a `.gitignore` that keeps build artifacts out of the repository.
 |--------|-------|--------|
 | [`lab01_Hutsul`](lab01_Hutsul/) | Clock tree configuration and interrupt service routines (ISR) in PSoC 4 | [README](lab01_Hutsul/README.md) |
 | [`lab02_Hutsul`](lab02_Hutsul/) | Asynchronous serial communication over UART (SCB): command-line console, Saleae Logic measurements | [README](lab02_Hutsul/README.md) |
-| [`lab03_Hutsul`](lab03_Hutsul/) | I2C master (SCB): bus scanner, register access to digital sensors (LSM6DS3TR-C, LIS3MDL, BMP280), transaction timing | [README](lab03_Hutsul/README.md) |
+| [`lab03_Hutsul`](lab03_Hutsul/) | I2C master (SCB): bus scanner, register access to digital sensors (LSM6DS3, LIS3MDL, BMP280), transaction timing in Saleae Logic | [README](lab03_Hutsul/README.md) |
 
 ## Hardware
 
