@@ -296,7 +296,7 @@ static void ReadOneId(const char *name, uint8 addr, uint8 reg, uint8 expected)
 
 static void ReadIds(void)
 {
-    ReadOneId("LSM WHO_AM_I", LSM_ADDR, LSM_REG_WHO_AM_I, 0x6Au);
+    ReadOneId("LSM WHO_AM_I", LSM_ADDR, LSM_REG_WHO_AM_I, 0x69u); /* LSM6DS3 on the board: 0x69 (LSM6DS3TR-C: 0x6A) */
     ReadOneId("LIS WHO_AM_I", LIS_ADDR, 0x0Fu, 0x3Du);
     ReadOneId("BMP ID",       BMP_ADDR, 0xD0u, 0x58u);
 }
